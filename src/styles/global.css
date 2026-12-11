@@ -424,11 +424,16 @@ button:focus-visible {
 }
 
 .social-links {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, 112px);
     justify-content: center;
-    align-items: center;
     gap: var(--gutter-md);
-    flex-wrap: wrap;
+}
+
+@media (min-width: 640px) {
+    .social-links {
+        grid-template-columns: repeat(4, 112px);
+    }
 }
 
 .contact-reveal {

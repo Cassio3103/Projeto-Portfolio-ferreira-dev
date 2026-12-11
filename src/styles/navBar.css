@@ -226,3 +226,20 @@
     line-height: 28px;
   }
 }
+
+/* Celulares bem estreitos (360px ou menos) */
+@media (max-width: 400px) {
+  .navbar {
+    padding: 16px;
+    gap: 8px;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+  }
+
+  .theme-toggle {
+    width: 36px;
+    height: 36px;
+  }
+}
