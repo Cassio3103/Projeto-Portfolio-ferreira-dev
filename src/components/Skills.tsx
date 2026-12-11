@@ -5,24 +5,20 @@ import {
   FaGitAlt,
   FaGithubAlt,
   FaJava,
-  FaJs,
-  FaPython,
 } from "react-icons/fa";
 
 import {
   SiCplusplus,
-  SiGooglecloud,
   SiGrafana,
   SiMysql,
   SiPostgresql,
   SiPrometheus,
-  SiReact,
   SiSpringboot,
 } from "react-icons/si";
 
 import RevealOnScroll from "./RevealOnScroll";
 import { useLanguage } from "./LanguageContext";
-import { FaC, FaGolang } from "react-icons/fa6";
+import {FaGolang } from "react-icons/fa6";
 
 interface Tecnologia {
   nome: string;
