@@ -76,7 +76,7 @@ skills: {
   title: "Tecnologias",
 
   subtitle:
-    "Stacks que uso para construir projetos DevOps, soluções de CI/CD e depoy seguro.",
+    "Stacks que uso para construir projetos DevOps, soluções de CI/CD e deploy seguro.",
 
   carouselLabel: "Carrossel de",
 
@@ -94,7 +94,7 @@ skills: {
       "Persistência e modelagem para sistemas de gestão.",
 
     tools:
-      "Fluxo de versionamento, orquestração, observabildiae e organização de entregas.",
+      "Fluxo de versionamento, orquestração, observabilidade e organização de entregas.",
   },
 },
 
@@ -131,7 +131,7 @@ contact: {
   title: "Vamos trabalhar juntos?",
 
   subtitle:
-    "Estou disponível para novos desafios em Back-End e parcerias em projetos Open Source.",
+    "Estou disponível para novos desafios e parcerias em projetos Open Source.",
 
   links: {
     linkedin: "LinkedIn",

@@ -45,7 +45,7 @@ export default function Skills() {
       tecnologias: [
         { nome: "Golang", icon: <FaGolang color="#3776ab" /> },
         { nome: "Java", icon: <FaJava color="#007396" /> },
-        { nome: "Spring Boot", icon: <SiSpringboot color="#6db33f" /> },
+        { nome: "Spring Boot", icon: <SiSpringboot color="#5b9d2f" /> },
         { nome: "C/C++", icon: <SiCplusplus color="#ab57ef" /> },
       ],
     },

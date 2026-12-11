@@ -148,7 +148,7 @@ contact: {
   title: "Let's work together?",
 
   subtitle:
-    "I'm available for new Back-End opportunities and collaborations on Open Source projects.",
+    "I'm available for new opportunities and collaborations on Open Source projects.",
 
   links: {
     linkedin: "LinkedIn",
