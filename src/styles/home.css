@@ -1,129 +1,211 @@
 /* HOME */
 
-#home {
-  min-height: 100vh;
-    
-  display: flex;
-  align-items: center;
-
-  padding: 120px 40px 60px;
-}
-
 .grid-home {
-  width: 100%;
-
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   align-items: center;
 
-  gap: 60px;
+  gap: var(--gutter-xl);
 }
 
 .texto-home {
+  order: 2;
+
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  align-items: flex-start;
+  gap: var(--gutter-md);
 }
 
-.texto-home p:first-child {
-  font-size: 1.7rem;
-  color: #9d00ff;
+.home-greeting {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gutter-sm);
 
-  font-weight: 500;
+  color: var(--tertiary);
+
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.home-greeting svg {
+  width: 16px;
+  height: 16px;
 }
 
 .texto-home h1 {
-  font-size: 4rem;
-  line-height: 1.1;
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
 
-  color: #fcfcfe;
+  color: var(--on-surface);
+  text-wrap: balance;
 }
 
-.texto-home h2 {
-  font-size: 2rem;
-  font-weight: 400;
+.home-subtitle {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 500;
 
-  color: #fbfbfc;
+  color: var(--on-surface-variant);
 }
 
-.texto-home p {
-  color: #f6f6f7;
+.home-description {
+  font-size: 16px;
+  line-height: 26px;
 
-  font-size: 1.1rem;
-  line-height: 1.8;
+  max-width: 65ch;
 
-  max-width: 600px;
+  color: var(--on-surface-variant);
+  text-wrap: pretty;
 }
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gutter-md);
+
+  padding-top: var(--gutter-sm);
+}
+
+/* Foto + selos decorativos */
 
 .foto-perfil {
+  order: 1;
+
   display: flex;
   justify-content: center;
 }
 
-.foto-perfil img {
-  width: 350px;
-  height: 350px;
+.foto-wrap {
+  position: relative;
+  display: inline-block;
+}
 
-  object-fit: cover;
+.foto-ring {
+  position: relative;
+  z-index: 10;
+
+  padding: var(--gutter-xs);
 
   border-radius: 50%;
+  border: 2px solid var(--tertiary);
+  background: var(--surface-container);
 
-  border: 4px solid #9d00ff;
-
-  box-shadow: 0 0 30px rgba(198, 100, 255, 0.37);
-
-  transition: transform 0.4s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
 }
 
-.foto-perfil img:hover {
-  transform: scale(1.03);
+.foto-ring img {
+  display: block;
+
+  width: 240px;
+  height: 240px;
+
+  object-fit: cover;
+  border-radius: 50%;
 }
 
-/* RESPONSIVIDADE */
+.badge-deco {
+  position: absolute;
 
-@media (max-width: 968px) {
+  object-fit: contain;
+
+  pointer-events: none;
+  user-select: none;
+
+  filter: drop-shadow(0 6px 12px rgba(24, 24, 27, 0.16));
+}
+
+.badge-gopher {
+  top: -48px;
+  right: -8px;
+
+  width: 112px;
+  height: 112px;
+
+  transform: rotate(12deg);
+  z-index: 0;
+}
+
+.badge-bash {
+  top: -8px;
+  left: -32px;
+
+  width: 64px;
+  height: 64px;
+
+  transform: rotate(-12deg);
+  z-index: 20;
+}
+
+.badge-docker {
+  bottom: -24px;
+  right: -24px;
+
+  width: 80px;
+  height: 80px;
+
+  transform: rotate(6deg);
+  z-index: 20;
+}
+
+/* Desktop */
+
+@media (min-width: 768px) {
+  .texto-home h1 {
+    font-size: 56px;
+    line-height: 64px;
+    letter-spacing: -1px;
+  }
+
+  .foto-ring img {
+    width: 288px;
+    height: 288px;
+  }
+
+  .badge-gopher {
+    top: -56px;
+    right: -16px;
+
+    width: 128px;
+    height: 128px;
+  }
+
+  .badge-bash {
+    top: 8px;
+    left: -56px;
+
+    width: 80px;
+    height: 80px;
+  }
+
+  .badge-docker {
+    bottom: -32px;
+    right: -40px;
+
+    width: 96px;
+    height: 96px;
+  }
+}
+
+@media (min-width: 1024px) {
   .grid-home {
-    grid-template-columns: 1fr;
-
-    text-align: center;
+    grid-template-columns: repeat(12, 1fr);
   }
 
   .texto-home {
-    align-items: center;
-  }
-
-  .texto-home h1 {
-    font-size: 3rem;
-  }
-
-  .texto-home h2 {
-    font-size: 1.6rem;
+    grid-column: span 7;
+    order: 1;
   }
 
   .foto-perfil {
-    order: -1;
-  }
+    grid-column: span 5;
+    order: 2;
 
-  .foto-perfil img {
-    width: 250px;
-    height: 250px;
-  }
-}
-
-@media (max-width: 600px) {
-  #home {
-    padding: 120px 20px 60px;
-  }
-
-  .texto-home h1 {
-    font-size: 2.4rem;
-  }
-
-  .texto-home h2 {
-    font-size: 1.3rem;
-  }
-
-  .texto-home p {
-    font-size: 1rem;
+    justify-content: flex-end;
   }
 }

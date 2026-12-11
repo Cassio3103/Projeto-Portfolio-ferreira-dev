@@ -8,7 +8,7 @@ export const en = {
   },
 
   home: {
-  greeting: "👋 Hi, my name is Cássio Ferreira",
+  greeting: "Hi, my name is Cássio Ferreira",
 
   title: "Developer and Operator",
 
@@ -16,6 +16,10 @@ export const en = {
 
   description:
     "Developer focused on building, scaling, maintaining and observing modern software applications.",
+
+  ctaProjects: "View Projects",
+
+  ctaContact: "Get in touch",
 },
 
   about: {
@@ -148,7 +152,7 @@ contact: {
   title: "Let's work together?",
 
   subtitle:
-    "I'm available for new opportunities and collaborations on Open Source projects.",
+    "I'm available for new challenges and collaborations on Open Source projects.",
 
   links: {
     linkedin: "LinkedIn",

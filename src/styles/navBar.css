@@ -3,22 +3,19 @@
 ========================= */
 
 .navbar {
-  position: fixed;
+  position: sticky;
   top: 0;
-  left: 0;
 
   width: 100%;
-
   padding: 20px 40px;
 
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: var(--gutter-md);
 
-  background: var(--navbar-bg);
-  border-bottom: 0.5px solid var(--accent);
-
-  backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--navbar-bg) 95%, transparent);
+  border-bottom: 1px solid var(--outline-variant);
 
   z-index: 1000;
 }
@@ -47,45 +44,79 @@
   align-items: center;
 
   gap: 20px;
-
-  font-size: 1.2rem;
 }
 
 .nav-links a {
+  display: inline-block;
+  padding-bottom: var(--gutter-xs);
+
   text-decoration: none;
 
-  color: var(--navbar-text);
+  color: var(--on-surface-variant);
 
+  font-size: 1.2rem;
+  line-height: 1.5;
   font-weight: 500;
 
-  transition: color 0.2s ease;
+  border-bottom: 2px solid transparent;
+
+  transition: color var(--t-nav), border-color var(--t-nav);
 }
 
 .nav-links a:hover {
-  color: var(--accent);
+  color: var(--on-surface);
 }
-
 
 .nav-links a.active {
-  color: var(--accent);
-
-  font-weight: 700;
+  color: var(--on-surface);
+  border-bottom-color: var(--tertiary);
 }
 
 
-.nav-links a.active::after {
-  content: "";
+/* =========================
+   Language Toggle
+========================= */
 
-  display: block;
+.language-toggle {
+  display: flex;
 
-  width: 100%;
-  height: 2px;
+  align-items: center;
+  justify-content: center;
 
-  margin-top: 4px;
+  gap: 6px;
 
-  background: var(--accent);
+  padding: var(--gutter-xs) var(--gutter-sm);
 
-  border-radius: 999px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius);
+
+  color: var(--on-surface-variant);
+
+  cursor: pointer;
+
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+
+  transition: color var(--t-state);
+}
+
+.language-toggle span {
+  transition: color var(--t-state);
+}
+
+.language-toggle .active {
+  color: var(--tertiary);
+}
+
+.language-toggle .separator {
+  opacity: 0.5;
+}
+
+.language-toggle:hover {
+  color: var(--on-surface);
 }
 
 
@@ -103,80 +134,29 @@
   height: 42px;
 
   border: none;
-  border-radius: 50%;
+  border-radius: var(--radius);
 
   background: transparent;
 
-  color: var(--navbar-text);
+  color: var(--theme-icon);
 
   cursor: pointer;
 
   font-size: 1.4rem;
 
-  transition: all 0.25s ease;
+  transition: opacity var(--t-state);
 }
-
 
 .theme-toggle:hover {
-  background: rgba(0, 0, 0, 0.08);
+  opacity: 0.8;
 }
 
 
 /* =========================
-   Language Toggle
-========================= */
-
-.language-toggle {
-
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
-  gap: 6px;
-
-  background: transparent;
-
-  border: none;
-
-  color: var(--navbar-text);
-
-  cursor: pointer;
-
-  font-size: 0.85rem;
-
-  font-weight: 700;
-
-  transition: all 0.25s ease;
-}
-
-
-.language-toggle span {
-  transition: color 0.25s ease;
-}
-
-
-.language-toggle .active {
-  color: var(--accent);
-}
-
-
-.language-toggle .separator {
-  opacity: 0.5;
-}
-
-
-.language-toggle:hover {
-  transform: scale(1.05);
-}
-
-
-/* =========================
-   Botão Menu
+   Botão Menu (mobile)
 ========================= */
 
 .menu-button {
-
   display: none;
 
   align-items: center;
@@ -186,7 +166,7 @@
 
   border: none;
 
-  color: var(--navbar-text);
+  color: var(--on-surface);
 
   cursor: pointer;
 
@@ -201,30 +181,21 @@
 @media (max-width: 768px) {
 
   .navbar {
-
     padding: 18px 24px;
-
   }
-
 
   .navbar-actions {
-
     gap: 12px;
-
   }
-
 
   .menu-button {
-
     display: flex;
 
+    position: relative;
     z-index: 1002;
-
   }
 
-
   .nav-links {
-
     position: fixed;
 
     top: 0;
@@ -233,44 +204,25 @@
     width: 100%;
     height: 100vh;
 
-
-    background: var(--navbar-bg);
-
-
-    display: flex;
+    background: var(--surface);
 
     flex-direction: column;
-
-
     justify-content: center;
-
     align-items: center;
-
 
     gap: 2rem;
 
-
     transition: right 0.35s ease;
 
-
     z-index: 1001;
-
   }
-
 
   .nav-links.active {
-
     right: 0;
-
   }
-
 
   .nav-links a {
-
-    color: var(--navbar-text);
-
-    font-size: 1.2rem;
-
+    font-size: 1.25rem;
+    line-height: 28px;
   }
-
 }

@@ -2,11 +2,11 @@ import "../styles/logo.css"
 
 export default function Logo() {
   return (
-    <h1 className="logo">
+    <a href="#home" className="logo">
       {"<"}
       <span>ferreira.dev</span>
       {"/"}
       <span className="cursor">{">"}</span>
-    </h1>
+    </a>
   );
 }

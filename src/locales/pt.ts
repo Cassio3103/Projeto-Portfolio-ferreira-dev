@@ -8,7 +8,7 @@ export const pt = {
   },
 
   home: {
-  greeting: "👋 Olá, me chamo Cássio Ferreira",
+  greeting: "Olá, me chamo Cássio Ferreira",
 
   title: "Desenvolvedor e Operador",
 
@@ -16,6 +16,10 @@ export const pt = {
 
   description:
     "Desenvolvedor focado em criar, escalar, manter e observar aplicações de software modernas.",
+
+  ctaProjects: "Ver Projetos",
+
+  ctaContact: "Entrar em contato",
 },
 about: {
   title: "Sobre Mim",

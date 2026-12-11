@@ -1,15 +1,14 @@
 .logo {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 1.7rem;
   font-weight: 700;
+  letter-spacing: -1px;
 
-  color: #6d00bc;
+  color: var(--tertiary);
+  text-decoration: none;
 
   display: flex;
   align-items: center;
-  gap: 3px;
-
-  letter-spacing: -1px;
 }
 
 .cursor {
@@ -33,5 +32,11 @@
 @media (max-width: 768px) {
   .logo {
     font-size: 1.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
   }
 }

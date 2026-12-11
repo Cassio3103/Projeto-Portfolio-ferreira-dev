@@ -1,31 +1,53 @@
+/* SOBRE MIM */
+
 .grid-sobre {
-    margin-top: -1rem;
-    display: flexbox;
-    grid-template-columns: 2.5fr 1fr;
-    gap: 40px;
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    gap: var(--gutter-lg);
     text-align: center;
 }
 
-.texto-sobre h1 {
-    margin-top: 3.5rem;
-    margin-bottom: 1rem;
-    font-size: 3rem;
+.texto-sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gutter-lg);
+}
+
+.texto-sobre h2 {
+    font-family: var(--font-display);
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+
+    color: var(--on-surface);
+}
+
+.texto-sobre .sobre-paragrafos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gutter-md);
 }
 
 .texto-sobre p {
-    margin-bottom: 1rem;
-    font-size: 1.2rem;
+    font-size: 16px;
+    line-height: 26px;
+
+    color: var(--on-surface-variant);
+    text-wrap: pretty;
 }
 
-/*.foto-perfil {
-    display: flex;
-    justify-content: center;
+.texto-sobre strong {
+    color: var(--on-surface);
+    font-weight: 600;
 }
 
-.foto-perfil img {
-    width: 100%;
-    max-width: 300px;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-}*/
+@media (min-width: 768px) {
+    .texto-sobre h2 {
+        font-size: 36px;
+        line-height: 44px;
+        letter-spacing: -0.5px;
+    }
+}

@@ -7,21 +7,19 @@ export default function Projetos2() {
   const { t } = useLanguage();
 
   return (
-    <section id="projetos" className="full-page bg-light">
+    <section id="projetos" className="section section--alt">
       <div className="container">
         <RevealOnScroll className="texto-projetos2">
           <RevealOnScroll className="section-heading align-left">
-            <h1 className="dark-title">{t.projects.title}</h1>
+            <h2>{t.projects.title}</h2>
           </RevealOnScroll>
 
           <div className="projects-list">
             {t.projects.list.map((projeto) => (
               <div className="project-card" key={projeto.title}>
-                <h2>{projeto.title}</h2>
+                <h3>{projeto.title}</h3>
 
-                <span className="project-stack">
-                  {projeto.stack}
-                </span>
+                <p className="project-stack">{projeto.stack}</p>
 
                 <p>{projeto.description}</p>
               </div>

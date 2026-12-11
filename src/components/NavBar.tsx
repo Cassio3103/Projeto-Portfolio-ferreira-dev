@@ -51,7 +51,9 @@ export function Navbar() {
         });
       },
       {
-        threshold: 0.5,
+        // Marca a seção que cruza a linha central da tela
+        rootMargin: "-45% 0px -50% 0px",
+        threshold: 0,
       }
     );
 

@@ -71,10 +71,10 @@ export default function Skills() {
   ];
 
   return (
-    <section id="tecnologias" className="full-page bg-light">
+    <section id="tecnologias" className="section">
       <div className="container">
         <RevealOnScroll className="section-heading">
-          <h1 className="dark-title">{t.skills.title}</h1>
+          <h2>{t.skills.title}</h2>
 
           <p>{t.skills.subtitle}</p>
         </RevealOnScroll>
@@ -94,7 +94,7 @@ export default function Skills() {
                 delay={grupoIndex * 120}
               >
                 <div className="skills-row-header">
-                  <h2>{grupo.categoria}</h2>
+                  <h3>{grupo.categoria}</h3>
                   <p>{grupo.descricao}</p>
                 </div>
 

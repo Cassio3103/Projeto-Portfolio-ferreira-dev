@@ -34,10 +34,10 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contato" className="full-page bg-dark">
+    <section id="contato" className="section">
       <div className="container contact-container">
-        <RevealOnScroll>
-          <h1>{t.contact.title}</h1>
+        <RevealOnScroll className="section-heading">
+          <h2>{t.contact.title}</h2>
 
           <p>{t.contact.subtitle}</p>
         </RevealOnScroll>
