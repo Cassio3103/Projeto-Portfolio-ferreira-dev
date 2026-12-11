@@ -10,12 +10,12 @@ export const en = {
   home: {
   greeting: "👋 Hi, my name is Cássio Ferreira",
 
-  title: "Full Stack Developer",
+  title: "Developer and Operator",
 
-  subtitle: "Java • Spring • React • TypeScript",
+  subtitle: "Infrastructure • CI/CD && GitOps • Docker • Observability • Testing",
 
   description:
-    "Developer focused on building modern, high-performance and scalable applications.",
+    "Developer focused on building, scaling, maintaining and observing modern software applications.",
 },
 
   about: {
@@ -23,71 +23,71 @@ export const en = {
 
   paragraph1: {
     start:
-      "I am a developer focused on building robust and scalable systems. I am currently pursuing a Bachelor's degree in Information Technology at ",
+      "I am a DevOps and infrastructure student, focused on deployment, CI/CD and systems observability. I currently work on observability projects. I am pursuing a Bachelor's degree in Information Technology at ",
 
     highlight1:
       "Digital Metropolis Institute - Federal University of Rio Grande do Norte (IMD-UFRN)",
 
     middle:
-      ", where I deepen my knowledge of software architecture and algorithms. I also hold a technical degree in Mechatronics from ",
+      ", where I deepen my knowledge of algorithms, networking and software architecture. Before that, I earned a technical degree in Mechatronics from ",
 
     highlight2:
       "Federal Institute of Rio Grande do Norte (IFRN)",
 
     end:
-      ", where I had my first practical contact with programming and built a solid foundation in the field.",
+      ", where I had my first contact with programming and embedded systems.",
   },
 
   paragraph2: {
     start:
-      "I currently work as a ",
+      "I work with ",
 
     highlight1:
-      "Freelancer",
+      "Docker, Prometheus and Grafana",
 
     middle:
-      ", developing ",
+      " to automate deliveries and monitor services, and I develop ",
 
     highlight2:
-      "Back-End",
+      "back-ends in Go and Java",
 
     end:
-      " systems using technologies I specialize in, such as ",
+      ". I also use ",
 
     highlight3:
-      "Java and Spring Boot",
+      "Linux",
 
     finish:
-      ".",
+      " daily and build IoT projects, combining my electronics background with networking and infrastructure.",
   },
 
   paragraph3: {
     start:
-      "In addition, I am expanding my stack toward microservices using ",
+      "I am deepening my knowledge of ",
 
     highlight1:
-      "Go",
+      "microservices in Go",
 
     middle:
-      ", while also exploring infrastructure technologies such as ",
+      ", ",
 
     highlight2:
-      "Docker",
+      "networking protocols",
 
     middle2:
       " and ",
 
     highlight3:
-      "Google Cloud Platform (GCP)",
+      "distributed systems",
 
     end:
-      ". My goal is to combine the agility of modern web development with the reliability of well-established ",
+      ", in addition to IoT projects. My goal is to combine fast deployment and reliable monitoring using well-established ",
 
     highlight4:
-      "Back-End",
+      "DevOps",
 
     finish:
-      " architectures.",
+      " tools.",
   },
 },
 
@@ -95,7 +95,7 @@ export const en = {
   title: "Technologies",
 
   subtitle:
-    "Technologies I use to build web applications, APIs and scalable backend solutions.",
+    "Stacks I use to build DevOps projects, CI/CD solutions and secure deployment.",
 
   carouselLabel: "Carousel of",
 
@@ -107,13 +107,13 @@ export const en = {
 
   descriptions: {
     languages:
-      "Main stack for backend development, APIs and web interfaces.",
+      "Main foundation for development and complete infrastructure systems.",
 
     databases:
-      "Persistence and data modeling for software systems.",
+      "Persistence and data modeling for management systems.",
 
     tools:
-      "Version control, cloud infrastructure and development workflow.",
+      "Version control, orchestration, observability and delivery workflow.",
   },
 },
 
@@ -122,37 +122,30 @@ projects: {
 
   list: [
     {
-      title: "UseByLua",
-      stack: "Java • Spring • PostgreSQL",
+      title: "sysagent",
+      stack: "Golang • PostgreSQL • Prometheus • Grafana",
       description:
-        "A Java and Spring application developed for an online accessories store. It uses PostgreSQL for data persistence and includes user authentication and product management.",
+        "A Golang application for collecting, processing and displaying kernel-level information from operating systems. It uses PostgreSQL for data persistence on one side. On the other, it exposes a '/metrics' endpoint scraped by Prometheus, which pulls information from /proc and feeds a Grafana dashboard.",
     },
 
     {
-      title: "Veterinary Clinic",
-      stack: "Java • Spring • React • TypeScript",
+      title: "Idus Observability Technical Challenge",
+      stack: "Prometheus • Grafana Alloy",
       description:
-        "A complete management system for a veterinary clinic, combining a Java + Spring backend with a React frontend. It includes appointments, pharmacy, grooming services and a pet accessories store.",
-    },
-
-    {
-      title: "Lingumap",
-      stack: "React • TypeScript",
-      description:
-        "A React and TypeScript frontend application that allows users to explore an interactive map and discover interesting facts about the languages and cultures of different countries.",
+        "An application configured in a Docker container, running on an internal network to collect metrics from a Prometheus test endpoint. The idea is to follow the best path for building complete dashboards using Grafana and Grafana Alloy (push method).",
     },
 
     {
       title: "WiShak",
-      stack: "Go • ESP32",
+      stack: "Go • ESP32 • C++ • MQTT Protocol",
       description:
-        "A project focused on capturing and analyzing Wi-Fi frames using an ESP32 alongside a Go application for networking and cybersecurity studies.",
+        "A project focused on capturing and analyzing Wi-Fi frames using an ESP32 alongside a Go application for networking and security studies. It also includes machine-to-machine communication using the MQTT protocol, with a broker implemented.",
     },
   ],
 },
 
 contact: {
-  title: "Let's build something together!",
+  title: "Let's work together?",
 
   subtitle:
     "I'm available for new Back-End opportunities and collaborations on Open Source projects.",

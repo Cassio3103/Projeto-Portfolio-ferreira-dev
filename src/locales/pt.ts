@@ -10,90 +10,73 @@ export const pt = {
   home: {
   greeting: "👋 Olá, me chamo Cássio Ferreira",
 
-  title: "Desenvolvedor Full Stack",
+  title: "Desenvolvedor e Operador",
 
-  subtitle: "Java • Spring • React • TypeScript",
+  subtitle: "Infraestrutura • CI/CD && GitOps • Docker • Observabilidade • Testes",
 
   description:
-    "Desenvolvedor focado em criar aplicações modernas, performáticas e escaláveis.",
+    "Desenvolvedor focado em criar, escalar, manter e observar aplicações de software modernas.",
 },
 about: {
   title: "Sobre Mim",
 
   paragraph1: {
     start:
-      "Sou um desenvolvedor focado na construção de sistemas robustos e escaláveis. Atualmente, curso o Bacharelado em Tecnologia da Informação no ",
+      "Sou estudante de DevOps e infraestrutura, com foco em deploy, CI/CD e observabilidade de sistemas. Hoje trabalho em projetos de observabilidade. Curso Bacharelado em Tecnologia da Informação no ",
 
     highlight1:
       "Instituto Metrópole Digital - Universidade Federal do Rio Grande do Norte (IMD-UFRN)",
 
     middle:
-      ", onde aprofundo meus conhecimentos em arquitetura de software e algoritmos. Também possuo ensino técnico em Mecatrônica pelo ",
+      ", onde aprofundo algoritmos, redes e arquitetura de software. Antes disso, fiz o ensino técnico em Mecatrônica no ",
 
     highlight2:
       "Instituto Federal do Rio Grande do Norte (IFRN)",
 
     end:
-      ", onde tive meu primeiro contato prático com programação e desenvolvi uma base sólida na área.",
+      ", onde tive meu primeiro contato com programação e com sistemas embarcados.",
   },
 
   paragraph2: {
     start:
-      "Atualmente atuo como ",
+      "Trabalho com ",
 
     highlight1:
-      "Freelancer",
+      "Docker, Prometheus e Grafana",
 
     middle:
-      ", desenvolvendo sistemas ",
+      " para automatizar entregas e monitorar serviços, e desenvolvo ",
 
     highlight2:
-      "Back-End",
+      "back-ends em Go e Java",
 
     end:
-      " utilizando linguagens e frameworks que domino, como ",
+      ". Também uso ",
 
     highlight3:
-      "Java e Spring Boot",
+      "Linux",
 
     finish:
-      ".",
+      " no dia a dia e construo projetos de IoT, unindo minha base em eletrônica com redes e infraestrutura.",
   },
 
   paragraph3: {
-    start:
-      "Além disso, estou expandindo meu stack para soluções baseadas em microsserviços utilizando ",
-
-    highlight1:
-      "Go",
-
-    middle:
-      ", além de explorar tecnologias de infraestrutura como ",
-
-    highlight2:
-      "Docker",
-
-    middle2:
-      " e ",
-
-    highlight3:
-      "Google Cloud Platform (GCP)",
-
-    end:
-      ". Meu objetivo é unir a agilidade do desenvolvimento web moderno com a segurança de arquiteturas ",
-
-    highlight4:
-      "Back-End",
-
-    finish:
-      " consolidadas.",
-  },
+  start: "Estou aprofundando ",
+  highlight1: "microsserviços em Go",
+  middle: ", ",
+  highlight2: "protocolos de redes",
+  middle2: " e ",
+  highlight3: "sistemas distribuídos",
+  end: ", além de projetos de IoT. Meu objetivo é unir deploy rápido e monitoramento confiável usando ferramentas ",
+  highlight4: "DevOps",
+  finish: " consolidadas.",
+},
 },
 skills: {
   title: "Tecnologias",
 
   subtitle:
-    "Stacks que uso para construir projetos web, APIs e soluções de backend.",
+    "Stacks que uso para construir projetos DevOps, soluções de CI/CD e depoy seguro.",
 
   carouselLabel: "Carrossel de",
 
@@ -105,13 +88,13 @@ skills: {
 
   descriptions: {
     languages:
-      "Base principal para backend, APIs e interfaces web.",
+      "Base principal para desenvolvimento e sistemas de infraestrutura completos.",
 
     databases:
       "Persistência e modelagem para sistemas de gestão.",
 
     tools:
-      "Fluxo de versionamento, cloud e organização de entregas.",
+      "Fluxo de versionamento, orquestração, observabildiae e organização de entregas.",
   },
 },
 
@@ -120,37 +103,32 @@ projects: {
 
   list: [
     {
-      title: "UseByLua",
-      stack: "Java • Spring • PostgreSQL",
+      title: "sysagent",
+      stack: "Golang • PostgreSQL • Prometheus • Grafana",
       description:
-        "Uma aplicação usando Java com Spring para uma loja virtual de acessórios. Utiliza PostgreSQL para persistência dos dados e conta com autenticação de usuários e gerenciamento de produtos.",
+        "Uma aplicação usando linguagem Golang para coleta, tratamento e exibição de informações de núcleo em sistemas operacionais. Utiliza PostgreSQL para persistência dos dados por um lado. Por outro lado, implementa endpoint '/metrics' conectado ao Prometheus, que realiza o pull de informações oriundas de /proc e manda para dashboard Grafana.",
     },
 
     {
-      title: "Clínica Veterinária",
-      stack: "Java • Spring • React • TypeScript",
+      title: "Desafio Técnico de Observabilidade Idus",
+      stack: "Prometheus • Grafana Alloy",
       description:
-        "Aplicação completa para gerenciamento de uma clínica veterinária, integrando Back-End em Java + Spring e Front-End em React. O sistema inclui consultas, farmácia, banho e tosa e loja de acessórios para pets.",
+        "Aplicação configurada em container docker, rodando em uma rede interna para coleta de métricas em endpoint de testes do Prometheus. A ideia é seguir o melhor caminho para a construção de dashboards completos usando ferramenta Grafana e Grafana Alloy (método push).",
     },
 
-    {
-      title: "Lingumap",
-      stack: "React • TypeScript",
-      description:
-        "Aplicação Front-End desenvolvida em React e TypeScript que permite explorar um mapa interativo para descobrir curiosidades sobre os idiomas e culturas de diversos países.",
-    },
+    
 
     {
       title: "WiShak",
-      stack: "Go • ESP32",
+      stack: "Go • ESP32 • C++ • Protocolo MQTT",
       description:
-        "Projeto envolvendo captura e análise de quadros Wi-Fi utilizando um ESP32 e uma aplicação desenvolvida em Go para estudo de redes de computadores e segurança.",
+        "Projeto envolvendo captura e análise de quadros Wi-Fi utilizando um ESP32 e uma aplicação desenvolvida em Go para estudo de redes de computadores e segurança. Ferramentas de comunicação máquina a máquina usando protocolo MQTT e Broker implementados.",
     },
   ],
 },
 
 contact: {
-  title: "Vamos construir algo juntos?",
+  title: "Vamos trabalhar juntos?",
 
   subtitle:
     "Estou disponível para novos desafios em Back-End e parcerias em projetos Open Source.",
@@ -167,4 +145,3 @@ footer: {
   copyright: "© 2026 Criado por Cássio Felipe Paiva Ferreira da Silva",
 },
 };
-

@@ -3,21 +3,26 @@ import type { CSSProperties, ReactElement } from "react";
 import {
   FaDocker,
   FaGitAlt,
+  FaGithubAlt,
   FaJava,
   FaJs,
   FaPython,
 } from "react-icons/fa";
 
 import {
+  SiCplusplus,
   SiGooglecloud,
+  SiGrafana,
   SiMysql,
   SiPostgresql,
+  SiPrometheus,
   SiReact,
   SiSpringboot,
 } from "react-icons/si";
 
 import RevealOnScroll from "./RevealOnScroll";
 import { useLanguage } from "./LanguageContext";
+import { FaC, FaGolang } from "react-icons/fa6";
 
 interface Tecnologia {
   nome: string;
@@ -42,11 +47,10 @@ export default function Skills() {
       categoria: t.skills.categories.languages,
       descricao: t.skills.descriptions.languages,
       tecnologias: [
-        { nome: "Python", icon: <FaPython color="#3776ab" /> },
+        { nome: "Golang", icon: <FaGolang color="#3776ab" /> },
         { nome: "Java", icon: <FaJava color="#007396" /> },
         { nome: "Spring Boot", icon: <SiSpringboot color="#6db33f" /> },
-        { nome: "JavaScript", icon: <FaJs color="#f7df1e" /> },
-        { nome: "React", icon: <SiReact color="#61dafb" /> },
+        { nome: "C/C++", icon: <SiCplusplus color="#ab57ef" /> },
       ],
     },
     {
@@ -62,8 +66,10 @@ export default function Skills() {
       descricao: t.skills.descriptions.tools,
       tecnologias: [
         { nome: "Docker", icon: <FaDocker color="#2496ed" /> },
-        { nome: "GCP", icon: <SiGooglecloud color="#4285f4" /> },
+        { nome: "Prometheus", icon: <SiPrometheus color="#f05032" /> },
+        { nome: "Grafana", icon: <SiGrafana color="#e7db29" /> },
         { nome: "Git/GitHub", icon: <FaGitAlt color="#f05032" /> },
+        { nome: "GitHub Actions", icon: <FaGithubAlt color="#010101" /> },
       ],
     },
   ];
