@@ -10,7 +10,7 @@ export const pt = {
   home: {
   greeting: "Olá, me chamo Cássio Ferreira",
 
-  title: "Desenvolvedor e Operador",
+  title: "Desenvolvimento e Operações",
 
   subtitle: "Infraestrutura • CI/CD && GitOps • Docker • Observabilidade • Testes",
 
