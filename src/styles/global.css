@@ -177,10 +177,14 @@ button:focus-visible {
 
 .section-heading h2 {
     font-family: var(--font-display);
-    font-size: 28px;
-    line-height: 34px;
-    letter-spacing: -0.25px;
+    font-size: clamp(2.25rem, 7vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -1px;
     font-weight: 700;
+    color: var(--on-surface);
+}
+
+[data-theme="dark"] #tecnologias .titulo-destaque {
     color: var(--on-surface);
 }
 
@@ -190,6 +194,7 @@ button:focus-visible {
     max-width: 65ch;
     color: var(--on-surface-variant);
 }
+
 
 @media (min-width: 768px) {
     .section-heading h2 {

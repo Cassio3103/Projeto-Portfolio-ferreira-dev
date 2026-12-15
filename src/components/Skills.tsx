@@ -17,6 +17,7 @@ import {
 } from "react-icons/si";
 
 import RevealOnScroll from "./RevealOnScroll";
+import SectionTitle from "./SectionTitle";
 import { useLanguage } from "./LanguageContext";
 import {FaGolang } from "react-icons/fa6";
 
@@ -74,7 +75,7 @@ export default function Skills() {
     <section id="tecnologias" className="section">
       <div className="container">
         <RevealOnScroll className="section-heading">
-          <h2>{t.skills.title}</h2>
+          <SectionTitle>{t.skills.title}</SectionTitle>
 
           <p>{t.skills.subtitle}</p>
         </RevealOnScroll>

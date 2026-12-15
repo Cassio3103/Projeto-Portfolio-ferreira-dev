@@ -1,5 +1,6 @@
 import RevealOnScroll from "./RevealOnScroll";
 import ProjectCard from "./ProjectCard";
+import SectionTitle from "./SectionTitle";
 import { useLanguage } from "./LanguageContext";
 
 import "../styles/projeto2.css";
@@ -12,7 +13,7 @@ export default function Projetos2() {
       <div className="container">
         <RevealOnScroll className="texto-projetos2">
           <RevealOnScroll className="section-heading align-left">
-            <h2>{t.projects.title}</h2>
+            <SectionTitle>{t.projects.title}</SectionTitle>
           </RevealOnScroll>
 
           <div className="projects-list">
