@@ -10,7 +10,7 @@ export const en = {
   home: {
   greeting: "Hi, my name is Cássio Ferreira",
 
-  title: "Development and Operations",
+  title: "Developer and Operator",
 
   subtitle: "Infrastructure • CI/CD && GitOps • Docker • Observability • Testing",
 
@@ -124,8 +124,15 @@ export const en = {
 projects: {
   title: "Featured Projects",
 
+  code: "Code",
+
+  viewMore: "Show more",
+
+  viewLess: "Show less",
+
   list: [
     {
+      id: "sysagent",
       title: "sysagent",
       stack: "Golang • PostgreSQL • Prometheus • Grafana",
       description:
@@ -133,6 +140,7 @@ projects: {
     },
 
     {
+      id: "idus-observabilidade",
       title: "Idus Observability Technical Challenge",
       stack: "Prometheus • Grafana Alloy",
       description:
@@ -140,6 +148,7 @@ projects: {
     },
 
     {
+      id: "wishak",
       title: "WiShak",
       stack: "Go • ESP32 • C++ • MQTT Protocol",
       description:

@@ -1,4 +1,5 @@
 import RevealOnScroll from "./RevealOnScroll";
+import ProjectCard from "./ProjectCard";
 import { useLanguage } from "./LanguageContext";
 
 import "../styles/projeto2.css";
@@ -16,13 +17,13 @@ export default function Projetos2() {
 
           <div className="projects-list">
             {t.projects.list.map((projeto) => (
-              <div className="project-card" key={projeto.title}>
-                <h3>{projeto.title}</h3>
-
-                <p className="project-stack">{projeto.stack}</p>
-
-                <p>{projeto.description}</p>
-              </div>
+              <ProjectCard
+                key={projeto.id}
+                id={projeto.id}
+                title={projeto.title}
+                stack={projeto.stack}
+                description={projeto.description}
+              />
             ))}
           </div>
         </RevealOnScroll>
