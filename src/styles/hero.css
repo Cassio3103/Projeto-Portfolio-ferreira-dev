@@ -15,14 +15,23 @@
     gap: var(--gutter-lg);
 }
 
+.texto-sobre h2::after {
+    content: ".";
+    color: var(--tertiary);
+}
+
 .texto-sobre h2 {
     font-family: var(--font-display);
-    font-size: 28px;
-    line-height: 34px;
-    letter-spacing: -0.25px;
+    font-size: clamp(2.25rem, 7vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -1px;
     font-weight: 700;
 
     color: var(--on-surface);
+}
+
+.titulo-destaque {
+    color: var(--tertiary);
 }
 
 .texto-sobre .sobre-paragrafos {
@@ -44,10 +53,4 @@
     font-weight: 600;
 }
 
-@media (min-width: 768px) {
-    .texto-sobre h2 {
-        font-size: 36px;
-        line-height: 44px;
-        letter-spacing: -0.5px;
-    }
-}
+

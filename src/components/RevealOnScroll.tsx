@@ -1,53 +1,53 @@
-import { useEffect, useRef, useState } from 'react';
-import type { ElementType, ReactNode } from 'react';
+import { useEffect, useRef, useState } from "react";
+import type { ReactNode } from "react";
 
-type RevealOnScrollProps = {
+interface RevealOnScrollProps {
   children: ReactNode;
   className?: string;
   delay?: number;
-  as?: ElementType;
-};
+}
 
+/**
+ * Faz o conteúdo "aparecer" toda vez que entra na tela
+ * (descendo ou subindo) e voltar ao estado inicial quando sai.
+ */
 export default function RevealOnScroll({
   children,
-  className = '',
+  className = "",
   delay = 0,
-  as: Element = 'div',
 }: RevealOnScrollProps) {
-  const ref = useRef<HTMLElement | null>(null);
-  const [isVisible, setIsVisible] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const current = ref.current;
+    const element = ref.current;
+
+    if (!element) return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          if (current) observer.unobserve(current);
-        }
+        setVisible(entry.isIntersecting);
       },
-      { threshold: 0.2, rootMargin: '0px 0px -80px 0px' }
+      {
+        threshold: 0,
+        // Dispara quando o topo do elemento passa de ~12% acima da base da tela
+        rootMargin: "0px 0px -12% 0px",
+      }
     );
 
-    if (current) {
-      observer.observe(current);
-    }
+    observer.observe(element);
 
-    return () => {
-      if (current) {
-        observer.unobserve(current);
-      }
-    };
+    return () => observer.disconnect();
   }, []);
 
   return (
-    <Element
+    <div
       ref={ref}
-      className={`reveal-on-scroll ${isVisible ? 'is-visible' : ''} ${className}`}
-      style={{ transitionDelay: `${delay}ms` }}
+      className={`reveal-on-scroll ${visible ? "is-visible" : ""} ${className}`}
+      // O atraso só vale na entrada; na saída o conteúdo some sem esperar
+      style={{ transitionDelay: visible ? `${delay}ms` : "0ms" }}
     >
       {children}
-    </Element>
+    </div>
   );
 }

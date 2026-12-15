@@ -4,11 +4,17 @@ import { useLanguage } from "./LanguageContext";
 function Hero() {
   const { t } = useLanguage();
 
+  // "Sobre" (1ª palavra) fica roxo; o resto acompanha o tema
+  const [primeiraPalavra, ...resto] = t.about.title.split(" ");
+
   return (
     <section id="sobre" className="section section--alt">
       <div className="container container--narrow grid-sobre">
         <RevealOnScroll className="texto-sobre">
-          <h2>{t.about.title}</h2>
+          <h2>
+            <span className="titulo-destaque">{primeiraPalavra}</span>
+            {resto.length > 0 && ` ${resto.join(" ")}`}
+          </h2>
 
           <div className="sobre-paragrafos">
             <p>
